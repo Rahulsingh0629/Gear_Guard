@@ -1,0 +1,28 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  margin-top: 64px; /* Header height */
+}
+
+.main {
+  flex: 1;
+  padding: var(--spacing-xl);
+  margin-left: 260px; /* Sidebar width */
+  transition: margin-left var(--transition-base);
+  overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+  .main {
+    margin-left: 0;
+    padding: var(--spacing-md);
+  }
+}
+
